@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-kozhikode-resume-template?ref=github)
 
-![IIM Kozhikode Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213a-41db-7470-bcd0-fe23a5b07fbd/1796187441341.webp)
+![IIM Kozhikode Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213a-41db-7470-bcd0-fe23a5b07fbd/1796187441341.webp)
 
 [Download the sample PDF](iim-kozhikode-resume-template.pdf)
 
