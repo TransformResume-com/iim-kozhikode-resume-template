@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-kozhikode-resume-template?ref=github)
 
-![IIM Kozhikode Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213a-41db-7470-bcd0-fe23a5b07fbd/1796187441341.webp)
+![IIM Kozhikode Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213a-41db-7470-bcd0-fe23a5b07fbd/1798127125829.webp)
 
 [Download the sample PDF](iim-kozhikode-resume-template.pdf)
 
@@ -12,6 +12,14 @@ IIM Kozhikode Resume Template. A two-page A4 academic-style resume for IIM Kozhi
 - Education table, academic achievements, work experience
 - Fellowships and internships, publications and paper presentations
 - Conferences, workshops and short courses, language and other details
+
+## Who this is for
+
+Students and graduates of IIM Kozhikode writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+IIM Kozhikode resume template, IIM Kozhikode resume, IIM Kozhikode CV, A4 resume template, free resume template, resume PDF download, online resume builder.
 
 ## What is Transform Resume
 
